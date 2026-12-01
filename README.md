@@ -20,14 +20,28 @@ A small browser-based project for validating HTML structure and basic SEO elemen
 
 - `index.html` – sample page with starter SEO metadata
 - `src/index.js` – validation script that runs automatically on page load
+- `react/` – standalone React/Vite version of the same validator
 
 ## Usage
 
 1. Open `index.html` in a browser.
-2. The script runs when the page loads.
+2. Follow the Quick tutorial on the page to open the browser developer tools.
+3. Check the Console tab for HTML validation and SEO validation results.
+4. Edit the page's metadata or content and reload to validate the changes.
+
+## React version
+
+1. Change into the `react` folder and run `npm install`.
+2. Run `npm run dev` and open the local URL shown by Vite.
 3. Check the browser console for HTML validation and SEO validation results.
 
+## Publish the React package to npm
 
+The React app has a publishable npm manifest in `react/package.json`. From the
+`react` folder, sign in with `npm login` and run `npm publish`. The publish
+script builds the app first. The package name `page-code-validation-react` must
+be available on npm; change the name in `react/package.json` if it is already
+taken. See [`react/README.md`](react/README.md) for package details.
 
 ## Notes
 

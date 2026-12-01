@@ -1,0 +1,47 @@
+{
+  "name": "page-code-validation-react",
+  "version": "1.0.0",
+  "description": "A React app that automatically validates page HTML and basic SEO metadata.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Irfan Ghouri",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IrfanGhuori/Page-code-validation.git",
+    "directory": "react"
+  },
+  "homepage": "https://github.com/IrfanGhuori/Page-code-validation#readme",
+  "bugs": {
+    "url": "https://github.com/IrfanGhuori/Page-code-validation/issues"
+  },
+  "keywords": [
+    "html-validator",
+    "seo",
+    "react",
+    "vite",
+    "accessibility"
+  ],
+  "files": [
+    "dist",
+    "src",
+    "public",
+    "index.html",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
