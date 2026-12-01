@@ -31,17 +31,27 @@ A small browser-based project for validating HTML structure and basic SEO elemen
 
 ## React version
 
+`npm i page-code-validation`
 1. Change into the `react` folder and run `npm install`.
 2. Run `npm run dev` and open the local URL shown by Vite.
 3. Check the browser console for HTML validation and SEO validation results.
 
-## Publish the React package to npm
+## Publish this project to npm
 
-The React app has a publishable npm manifest in `react/package.json`. From the
-`react` folder, sign in with `npm login` and run `npm publish`. The publish
-script builds the app first. The package name `page-code-validation-react` must
-be available on npm; change the name in `react/package.json` if it is already
-taken. See [`react/README.md`](react/README.md) for package details.
+The repository root has an npm manifest in `package.json` that publishes the
+standalone validator and React app. Install the React app dependencies, sign in
+to npm, and publish from the repository root:
+
+```sh
+npm install --prefix react
+npm login
+npm publish
+```
+
+The publish script builds the React app first. The package name
+`page-code-validation` must be available on npm; change the `name` in
+`package.json` if it is already taken. The React app can also be published
+separately from `react/`; see [`react/README.md`](react/README.md).
 
 ## Notes
 

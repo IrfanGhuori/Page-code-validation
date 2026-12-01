@@ -1,0 +1,43 @@
+{
+  "name": "page-code-validation",
+  "version": "1.0.0",
+  "description": "Browser-based HTML and SEO validation with standalone and React versions.",
+  "license": "MIT",
+  "author": "Irfan Ghouri",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IrfanGhuori/Page-code-validation.git"
+  },
+  "homepage": "https://github.com/IrfanGhuori/Page-code-validation#readme",
+  "bugs": {
+    "url": "https://github.com/IrfanGhuori/Page-code-validation/issues"
+  },
+  "keywords": [
+    "html-validator",
+    "seo",
+    "accessibility",
+    "react",
+    "vite"
+  ],
+  "files": [
+    "index.html",
+    "src/index.js",
+    "react/dist",
+    "react/src",
+    "react/public",
+    "react/index.html",
+    "react/package.json",
+    "react/package-lock.json",
+    "react/README.md",
+    "react/LICENSE",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build:react": "npm --prefix react run build",
+    "prepublishOnly": "npm run build:react"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
