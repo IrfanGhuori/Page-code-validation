@@ -58,6 +58,5 @@ separately from `react/`; see [`react/README.md`](react/README.md).
 - HTML validation uses `https://validator.w3.org/nu/?out=json`
 - SEO validation logs warnings and errors directly in the console
 - Update `index.html` metadata and DOM structure to improve validation results
--
--
+
 <a href="https://www.buymeacoffee.com/irfanghuori" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 60px !important;width: 217px !important;" ></a>
